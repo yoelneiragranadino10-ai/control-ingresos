@@ -1,0 +1,9 @@
+build/
+dist/
+*.spec
+__pycache__/
+datos/
+datos_antiguos/
+*.db
+venv_build/
+instalador/
